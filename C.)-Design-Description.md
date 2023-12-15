@@ -1,0 +1,2 @@
+Different modules for different sections of the game such as the logic elements of the game, VGA section, and display were all kept in different modules. The VGA/display section of the project was done first so that we could see what was happening on the logic side. 
+NOTE: all of the files have to be in the same folder for the game to work.
