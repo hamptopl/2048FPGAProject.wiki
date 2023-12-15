@@ -1,0 +1,1 @@
+This module converts the clock on the board to the VGA clock. We had to reduce the board clock at 50MHz to the VGA clock at 25MHz. Also, it controls how fast the player and obstacles update. This came from the project "snake-game-FPGA-Verilog" ( https://github.com/mohamedAlmorsi/snake-game-FPGA-Verilog ).
