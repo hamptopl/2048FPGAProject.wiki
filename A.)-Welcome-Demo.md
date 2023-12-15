@@ -1,1 +1,2 @@
-Welcome to the 
+Welcome to the 2048FPGAProject wiki!
+
