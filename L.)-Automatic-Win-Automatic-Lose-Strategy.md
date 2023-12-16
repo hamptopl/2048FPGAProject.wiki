@@ -2,7 +2,7 @@ Because our game does not randomize where the next 2 block spawns, there are way
 
 In the case of the automatic win, the ideal strategy follows a method of completion. 
 
-The moves are as follows
+The moves are as follows:
 
 Move right 34 times 
 
